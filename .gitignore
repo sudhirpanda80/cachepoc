@@ -1,0 +1,105 @@
+# ── .NET ──────────────────────────────────────────────────────────────────────
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+*.DotSettings.user
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+**/publish/
+**/PublishOutput/
+
+# Entity Framework migrations temp
+*.mdf
+*.ldf
+
+# SQLite databases (runtime-generated)
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets / config overrides (keep appsettings.json, ignore environment-specific)
+appsettings.*.json
+!appsettings.Development.json
+secrets.json
+**/secrets.json
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*/
+TestResults/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+.vscode/
+*.code-workspace
+
+# ── React / Node ───────────────────────────────────────────────────────────────
+fe/node_modules/
+fe/dist/
+fe/.env
+fe/.env.local
+fe/.env.*.local
+fe/.cache/
+fe/coverage/
+fe/.parcel-cache/
+
+# npm / yarn / pnpm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp.*
+.yarn/
+
+# Vite
+fe/.vite/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# (keep docker-compose.yml tracked; ignore override files with local secrets)
+docker-compose.override.yml
